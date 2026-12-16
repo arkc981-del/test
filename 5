@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b5563"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f5f8b"/>
+    </marker>
+    <style>
+      .title { font-size: 24px; font-weight: 700; fill: #1f2937; }
+      .subtitle { font-size: 13px; fill: #6b7280; }
+      .layer-label { font-size: 13px; font-weight: 700; fill: #374151; letter-spacing: 0.4px; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+      .box-accent { fill: #eef5fa; stroke: #1f5f8b; stroke-width: 1.5; rx: 10; }
+      .box-soft { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.2; stroke-dasharray: 6 4; rx: 10; }
+      .box-title { font-size: 14px; font-weight: 700; fill: #111827; }
+      .box-text { font-size: 12px; fill: #374151; }
+      .small { font-size: 11px; fill: #6b7280; }
+      .flow { stroke: #4b5563; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+      .flow-accent { stroke: #1f5f8b; stroke-width: 2; fill: none; marker-end: url(#arrowAccent); }
+      .flow-dash { stroke: #9ca3af; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; marker-end: url(#arrow); }
+      .note { font-size: 11px; fill: #6b7280; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="1020" fill="#f3f6f9"/>
+
+  <text x="44" y="48" class="title">LLM-агент продуктового аналитика — обезличенная архитектурная схема</text>
+  <text x="44" y="72" class="subtitle">Логические компоненты, потоки данных и контуры контроля. Названия систем и организаций заменены родовыми терминами.</text>
+
+  <!-- Layer 1: Users and channels -->
+  <rect x="36" y="100" width="1368" height="128" fill="#ffffff" stroke="#dbe3eb" rx="14"/>
+  <text x="56" y="126" class="layer-label">1. ПОЛЬЗОВАТЕЛИ И КАНАЛЫ</text>
+
+  <rect x="60" y="142" width="240" height="66" class="box"/>
+  <text x="76" y="166" class="box-title">Продуктовый аналитик</text>
+  <text x="76" y="186" class="box-text">Вопрос, уточнение, ревью</text>
+
+  <rect x="330" y="142" width="240" height="66" class="box"/>
+  <text x="346" y="166" class="box-title">Веб-панель</text>
+  <text x="346" y="186" class="box-text">История, SQL, CSV/PNG</text>
+
+  <rect x="600" y="142" width="240" height="66" class="box"/>
+  <text x="616" y="166" class="box-title">Чат-бот</text>
+  <text x="616" y="186" class="box-text">Быстрые запросы</text>
+
+  <rect x="870" y="142" width="260" height="66" class="box"/>
+  <text x="886" y="166" class="box-title">Виджет в базе знаний</text>
+  <text x="886" y="186" class="box-text">«Спросить агента»</text>
+
+  <rect x="1160" y="142" width="220" height="66" class="box-soft"/>
+  <text x="1176" y="166" class="box-title">Владелец решения</text>
+  <text x="1176" y="186" class="box-text">Использование инсайтов</text>
+
+  <!-- Arrow down to orchestration -->
+  <path d="M 720 230 L 720 268" class="flow-accent"/>
+  <text x="732" y="254" class="note">запрос / ответ</text>
+
+  <!-- Layer 2: Orchestration -->
+  <rect x="36" y="272" width="1368" height="154" fill="#ffffff" stroke="#dbe3eb" rx="14"/>
+  <text x="56" y="298" class="layer-label">2. ОРКЕСТРАЦИЯ И АГЕНТНЫЕ РОЛИ</text>
+
+  <rect x="60" y="314" width="250" height="88" class="box-accent"/>
+  <text x="76" y="340" class="box-title">Оркестратор</text>
+  <text x="76" y="360" class="box-text">Разбор вопроса, состояние</text>
+  <text x="76" y="378" class="box-text">диалога, вызов инструментов</text>
+
+  <rect x="340" y="314" width="230" height="88" class="box"/>
+  <text x="356" y="340" class="box-title">Планировщик SQL</text>
+  <text x="356" y="360" class="box-text">Факты, измерения, joins,</text>
+  <text x="356" y="378" class="box-text">фильтры, период</text>
+
+  <rect x="600" y="314" width="230" height="88" class="box"/>
+  <text x="616" y="340" class="box-title">Генератор SQL</text>
+  <text x="616" y="360" class="box-text">Запрос на диалекте</text>
+  <text x="616" y="378" class="box-text">целевой СУБД</text>
+
+  <rect x="860" y="314" width="250" height="88" class="box"/>
+  <text x="876" y="340" class="box-title">Дизайнер визуализации</text>
+  <text x="876" y="360" class="box-text">Тип графика, спецификация,</text>
+  <text x="876" y="378" class="box-text">подписи и единицы</text>
+
+  <rect x="1140" y="314" width="240" height="88" class="box"/>
+  <text x="1156" y="340" class="box-title">Сборка ответа</text>
+  <text x="1156" y="360" class="box-text">Результат, SQL, ссылки,</text>
+  <text x="1156" y="378" class="box-text">актуальность, lineage</text>
+
+  <path d="M 310 358 L 336 358" class="flow"/>
+  <path d="M 570 358 L 596 358" class="flow"/>
+  <path d="M 830 358 L 856 358" class="flow"/>
+  <path d="M 1110 358 L 1136 358" class="flow"/>
+
+  <!-- Layer 3: Knowledge and semantic layer -->
+  <rect x="36" y="466" width="660" height="230" fill="#ffffff" stroke="#dbe3eb" rx="14"/>
+  <text x="56" y="492" class="layer-label">3. ЗНАНИЯ И СЕМАНТИЧЕСКИЙ СЛОЙ</text>
+
+  <rect x="60" y="508" width="280" height="76" class="box"/>
+  <text x="76" y="532" class="box-title">Поиск знаний (RAG)</text>
+  <text x="76" y="552" class="box-text">База знаний, BI-метаданные,</text>
+  <text x="76" y="570" class="box-text">каталог потоков, схемы СУБД</text>
+
+  <rect x="370" y="508" width="300" height="76" class="box-accent"/>
+  <text x="386" y="532" class="box-title">Семантический слой</text>
+  <text x="386" y="552" class="box-text">Метрики, измерения, формулы,</text>
+  <text x="386" y="570" class="box-text">разрезы, владельцы, SLA, качество</text>
+
+  <rect x="60" y="602" width="280" height="74" class="box"/>
+  <text x="76" y="626" class="box-title">Каталог данных</text>
+  <text x="76" y="646" class="box-text">Датасеты, витрины,</text>
+  <text x="76" y="664" class="box-text">связи «источник → отчёт»</text>
+
+  <rect x="370" y="602" width="300" height="74" class="box-soft"/>
+  <text x="386" y="626" class="box-title">Политики и промпты</text>
+  <text x="386" y="646" class="box-text">Версионируемые правила,</text>
+  <text x="386" y="664" class="box-text">ограничения и шаблоны</text>
+
+  <!-- Layer 4: Execution and control -->
+  <rect x="724" y="466" width="680" height="230" fill="#ffffff" stroke="#dbe3eb" rx="14"/>
+  <text x="744" y="492" class="layer-label">4. КОНТРОЛЬ И БЕЗОПАСНОЕ ИСПОЛНЕНИЕ</text>
+
+  <rect x="748" y="508" width="300" height="76" class="box"/>
+  <text x="764" y="532" class="box-title">Валидатор SQL</text>
+  <text x="764" y="552" class="box-text">Синтаксис, семантика, политики,</text>
+  <text x="764" y="570" class="box-text">лимиты, EXPLAIN и стоимость</text>
+
+  <rect x="1080" y="508" width="300" height="76" class="box"/>
+  <text x="1096" y="532" class="box-title">Исполнитель (read-only)</text>
+  <text x="1096" y="552" class="box-text">Пул соединений, statement_timeout,</text>
+  <text x="1096" y="570" class="box-text">лимит строк, права только на чтение</text>
+
+  <rect x="748" y="602" width="300" height="74" class="box"/>
+  <text x="764" y="626" class="box-title">Аудит и защита данных</text>
+  <text x="764" y="646" class="box-text">Журналирование, маскирование,</text>
+  <text x="764" y="664" class="box-text">контроль доступа, инциденты</text>
+
+  <rect x="1080" y="602" width="300" height="74" class="box-soft"/>
+  <text x="1096" y="626" class="box-title">Качество и регрессия</text>
+  <text x="1096" y="646" class="box-text">Эталонные вопросы, метрики</text>
+  <text x="1096" y="664" class="box-text">качества, мониторинг</text>
+
+  <path d="M 720 424 L 720 452" class="flow"/>
+  <path d="M 720 452 L 400 452 L 400 504" class="flow-dash"/>
+  <path d="M 720 452 L 900 452 L 900 504" class="flow"/>
+  <path d="M 1048 546 L 1076 546" class="flow"/>
+  <path d="M 1230 584 L 1230 598" class="flow-dash"/>
+
+  <!-- Layer 5: Sources -->
+  <rect x="36" y="726" width="1368" height="180" fill="#ffffff" stroke="#dbe3eb" rx="14"/>
+  <text x="56" y="752" class="layer-label">5. ИСТОЧНИКИ ДАННЫХ И ВНЕШНИЕ СИСТЕМЫ</text>
+
+  <rect x="60" y="768" width="250" height="104" class="box"/>
+  <text x="76" y="794" class="box-title">Хранилище данных</text>
+  <text x="76" y="814" class="box-text">Реплика для чтения:</text>
+  <text x="76" y="832" class="box-text">факты, агрегаты, витрины</text>
+  <text x="76" y="850" class="small">Только SELECT</text>
+
+  <rect x="340" y="768" width="230" height="104" class="box"/>
+  <text x="356" y="794" class="box-title">База знаний</text>
+  <text x="356" y="814" class="box-text">Метрики, регламенты,</text>
+  <text x="356" y="832" class="box-text">лучшие практики</text>
+
+  <rect x="600" y="768" width="230" height="104" class="box"/>
+  <text x="616" y="794" class="box-title">BI-платформа</text>
+  <text x="616" y="814" class="box-text">Датасеты, чарты,</text>
+  <text x="616" y="832" class="box-text">дашборды, метаданные</text>
+
+  <rect x="860" y="768" width="240" height="104" class="box"/>
+  <text x="876" y="794" class="box-title">Оркестратор потоков</text>
+  <text x="876" y="814" class="box-text">DAG, расписания,</text>
+  <text x="876" y="832" class="box-text">происхождение данных</text>
+
+  <rect x="1130" y="768" width="250" height="104" class="box-accent"/>
+  <text x="1146" y="794" class="box-title">LLM-шлюз</text>
+  <text x="1146" y="814" class="box-text">Корпоративный контур</text>
+  <text x="1146" y="832" class="box-text">доступа к модели</text>
+
+  <path d="M 1110 658 L 1110 700 L 1230 700 L 1230 764" class="flow"/>
+  <text x="1120" y="716" class="note">чтение данных</text>
+  <path d="M 900 658 L 900 700 L 185 700 L 185 764" class="flow-dash"/>
+  <text x="500" y="716" class="note">метаданные и знания</text>
+
+  <path d="M 720 764 L 720 700 L 720 680" class="flow-accent"/>
+  <text x="732" y="742" class="note">контекст запроса</text>
+
+  <!-- Footer legend -->
+  <rect x="36" y="930" width="1368" height="60" fill="#ffffff" stroke="#dbe3eb" rx="12"/>
+  <text x="56" y="956" class="layer-label">ЛЕГЕНДА</text>
+  <line x1="150" y1="951" x2="200" y2="951" class="flow-accent"/>
+  <text x="210" y="956" class="note">основной поток запроса и ответа</text>
+  <line x1="430" y1="951" x2="480" y2="951" class="flow"/>
+  <text x="490" y="956" class="note">вызов инструмента / чтение</text>
+  <line x1="690" y1="951" x2="740" y2="951" class="flow-dash"/>
+  <text x="750" y="956" class="note">вспомогательные метаданные и контроль качества</text>
+  <text x="1150" y="956" class="note">Схема обезличена</text>
+</svg>
